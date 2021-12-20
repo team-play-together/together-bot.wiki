@@ -18,6 +18,15 @@
 
 ## Logging
 
+- `console.log`?
+- [pino](https://getpino.io/) - jsou out
+- [winston](https://github.com/winstonjs/winston)
+- [cabin](https://cabinjs.com/)
+
+## dotenv
+
+- [dotenv](https://github.com/motdotla/dotenv)
+
 ## heroku
 
 현재 사용하고 있는 Container 배포로 똑같이 가능해보인다.
