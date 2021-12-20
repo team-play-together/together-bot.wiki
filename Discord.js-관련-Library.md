@@ -22,6 +22,9 @@
 - [pino](https://getpino.io/) - jsou out
 - [winston](https://github.com/winstonjs/winston)
 - [cabin](https://cabinjs.com/)
+- [bunyan](https://github.com/trentm/node-bunyan)
+- [loglevel](https://github.com/pimterry/loglevel)
+- [npmlog](https://github.com/npm/npmlog)
 
 ## dotenv
 
