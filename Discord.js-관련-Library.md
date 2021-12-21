@@ -16,6 +16,12 @@
 
 ## DB Library
 
+특정 DB에 종속된 모듈 쓰기
+- [node-postgres](https://node-postgres.com/)
+
+저장소 패턴을 위한 Query builder?
+- [Kenx.js](https://knexjs.org/)
+
 ## Logging
 
 - `console.log`?
