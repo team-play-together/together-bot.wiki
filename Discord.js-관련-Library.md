@@ -10,7 +10,7 @@
 
 ## Test
 
-- [Jest](https://jestjs.io/)
+- **[Jest](https://jestjs.io/): meta와 react가 지지해서 선택**
 - [Mocha](https://mochajs.org/)
 - [Jasmine](https://jasmine.github.io/)
 
@@ -26,7 +26,7 @@
 ## Logging
 
 - `console.log`?
-- [pino](https://getpino.io/) - jsou out
+- **[pino](https://getpino.io/): 쓰기 쉬워 보임. JSON 출력이지만 읽기 쉽게 보여주는 모듈이 있음.**
 - [winston](https://github.com/winstonjs/winston)
 - [cabin](https://cabinjs.com/)
 - [bunyan](https://github.com/trentm/node-bunyan)
